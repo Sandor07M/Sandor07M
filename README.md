@@ -1,16 +1,18 @@
-## Hi there 👋
+# ![Banner de dragón](./img/baner.jpg) Bienvenido a mi github👋🐉
 
-<!--
-**Sandor07M/Sandor07M** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador en formación enfocado en Python, automatización y control de versiones con Git y GitHub.
 
-Here are some ideas to get you started:
+## 🚀 Lo que estoy construyendo y aprendiendo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Python:** Comprehensions, manejo de errores, módulos y visualización de datos con `matplotlib`.
+- **Git & GitHub:** Flujos de trabajo con ramas, Pull Requests y documentación profesional en Markdown.
+- **Próximos pasos:** Desarrollo backend y proyectos reales aplicados.
+
+## 🛠️ Herramientas y tecnologías
+
+- **Lenguajes:** Python, HTML
+- **Entorno:** Visual Studio Code, Git, GitHub
+
+## 📫 Cómo contactarme
+
+- **GitHub:** [@Sandor07M](https://github.com/Sandor07M)
